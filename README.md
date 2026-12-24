@@ -51,9 +51,6 @@ Leave the orbital view behind and explore on foot. Surface markers and the **cod
 Catalog worlds beyond the Kuiper belt open in the same globe explorer using **published data**.
 
 These distant worlds are available for direct exploration through the catalog; they are **not destinations for a simulated ballistic flight**.
-
-Enjoy!
-
 ## 🛠️ Built for the Grokathon
 
 Created using **Grok** for the **BDBI x SpaceXSI Grokathon**, Aphelion brings orbital mechanics, planetary visualization, and surface exploration into one playable journey.
